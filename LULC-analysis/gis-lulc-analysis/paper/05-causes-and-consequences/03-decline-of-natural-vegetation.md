@@ -1,0 +1,3 @@
+# 5.3 Decline of Natural Vegetation
+
+Vegetation cover fell from just under a third of the study area in 2000 to under a quarter by 2024, a loss of over 620 km². This decline is almost entirely attributable to conversion to agriculture and, to a lesser extent, to settlement expansion, rather than to any single catastrophic event. The consequence of this steady attrition is a gradual erosion of the ecological services vegetation provides in a floodplain setting — shade and windbreak for homesteads, some buffering of flood peaks, habitat for birds and small wildlife, and carbon storage — none of which are dramatic in isolation but which compound over a 24-year period into a landscape with markedly less natural cover than it had at the start of the century.
