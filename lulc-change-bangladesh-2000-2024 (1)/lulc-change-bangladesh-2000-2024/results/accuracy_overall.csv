@@ -1,0 +1,4 @@
+metric,value
+overall_accuracy_pct,87.23
+kappa,0.837
+reference_points,47.0
